@@ -1,5 +1,5 @@
 ﻿{
-    "version":  "26.11.2500",
+    "version":  "26.12.900",
     "files":  [
                   {
                       "path":  "jpeg62.dll",
@@ -53,18 +53,18 @@
                   },
                   {
                       "path":  "RecSAI.exe",
-                      "sha256":  "48d09c3f54b85ed0f3ba443f2af00cae700b11e09bcd93f7479b987d793bfb5b",
-                      "size":  981349
+                      "sha256":  "65ff28d41465ad04e6c02a2103cc29c9faf8ae1fe5cc56b4e84086f4069bd3b4",
+                      "size":  981833
                   },
                   {
                       "path":  "RecSAI.Sai2ThumbnailProvider.dll",
-                      "sha256":  "6862ea6db2881a3745585fdef56a5a55b394a5b66c00c7ae4c2ca2627edd1b8f",
-                      "size":  100322
+                      "sha256":  "a173e857069e97b36f0b4dcd6d1c17719f04881f16965e451272401e59fd1f67",
+                      "size":  100320
                   },
                   {
                       "path":  "RecSAI.ThumbnailProvider.dll",
-                      "sha256":  "2cf30b427019c723c5e7b0ea485fcbdb58c0062abd62020237801863bddde9f2",
-                      "size":  58264
+                      "sha256":  "8490168e1f7a5ed38c35b873637a9da63139e0e8117f92dbe350d7d777e67844",
+                      "size":  58202
                   },
                   {
                       "path":  "System.Buffers.dll",
@@ -83,8 +83,8 @@
                   },
                   {
                       "path":  "webui.pkg",
-                      "sha256":  "bf04a4bd96438b4c821a10f86954addc7739989c13ba698cfa3275c26e41688a",
-                      "size":  749208
+                      "sha256":  "62e97d17c6e1b7c8a99faf5853d080075434e919716dc3b82303b12e1884317f",
+                      "size":  749210
                   },
                   {
                       "path":  "WebView2Loader.dll",
@@ -97,5 +97,5 @@
                       "size":  523796
                   }
               ],
-    "generatedAtUtc":  "2026-11-25T12:02:17.6451156Z"
+    "generatedAtUtc":  "2026-12-09T14:06:37.3434526Z"
 }
