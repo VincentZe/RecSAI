@@ -1,11 +1,11 @@
 ﻿[
     {
-        "version":  "26.12.900",
-        "date":  "2026-12-09",
+        "version":  "26.12.1104",
+        "date":  "2026-12-11",
         "title":  "版本更新",
-        "package_name":  "RecSAI-26.12.900.zip",
-        "package_url":  "RecSAI-26.12.900.zip",
-        "manifest_url":  "manifest.26.12.900.json",
+        "package_name":  "RecSAI-26.12.1104.zip",
+        "package_url":  "RecSAI-26.12.1104.zip",
+        "manifest_url":  "manifest.26.12.1104.json",
         "is_latest":  true
     },
     {
