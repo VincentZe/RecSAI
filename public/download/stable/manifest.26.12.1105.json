@@ -1,5 +1,5 @@
 ﻿{
-    "version":  "26.12.1104",
+    "version":  "26.12.1105",
     "files":  [
                   {
                       "path":  "jpeg62.dll",
@@ -53,8 +53,8 @@
                   },
                   {
                       "path":  "RecSAI.exe",
-                      "sha256":  "e4d6f195c192dd2cefb534e1d56828606728e47ae272147c4676de1267148039",
-                      "size":  983141
+                      "sha256":  "785acbfd66422851658b23307f351b4b124973ebf591cb478bf22e2245e9bc1a",
+                      "size":  983161
                   },
                   {
                       "path":  "RecSAI.Sai2ThumbnailProvider.dll",
@@ -97,5 +97,5 @@
                       "size":  523796
                   }
               ],
-    "generatedAtUtc":  "2026-12-11T12:36:52.8488622Z"
+    "generatedAtUtc":  "2026-12-11T14:04:04.4745647Z"
 }
