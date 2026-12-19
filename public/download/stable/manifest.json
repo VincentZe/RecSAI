@@ -1,5 +1,5 @@
 ﻿{
-    "version":  "26.12.1105",
+    "version":  "26.12.1900",
     "files":  [
                   {
                       "path":  "jpeg62.dll",
@@ -48,13 +48,13 @@
                   },
                   {
                       "path":  "recsai-video-encoder.exe",
-                      "sha256":  "8e0f9458bc801663ba8e40d763f704adb0e6ec6ad1e75ef00d0d0c7d0a721989",
-                      "size":  2027896
+                      "sha256":  "a851844031af7c07837afa210aa7ef2375f012e7dda0782c261ebb3c084c343b",
+                      "size":  2028057
                   },
                   {
                       "path":  "RecSAI.exe",
-                      "sha256":  "785acbfd66422851658b23307f351b4b124973ebf591cb478bf22e2245e9bc1a",
-                      "size":  983161
+                      "sha256":  "24df7ca09f770626f983e24098308fd88d529cae5ab1c0a8ff21521ccadaa3c8",
+                      "size":  983165
                   },
                   {
                       "path":  "RecSAI.Sai2ThumbnailProvider.dll",
@@ -97,5 +97,5 @@
                       "size":  523796
                   }
               ],
-    "generatedAtUtc":  "2026-12-11T14:04:04.4745647Z"
+    "generatedAtUtc":  "2026-12-19T14:51:03.1601174Z"
 }
